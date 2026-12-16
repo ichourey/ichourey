@@ -2,7 +2,6 @@
 
 ### About Me
 - 🌱 I’m currently working on building my first few projects.
-- ⚡ Fun fact: I'm a coffee enthusiast!
 
 ---
 
